@@ -94,7 +94,7 @@
       accessStatus.textContent = language === 'fr' ? 'OUVERT' : 'OPEN';
       accessResult.textContent = language === 'fr'
         ? `Franchissable jusqu’à ${clockLabel(Math.floor(activeWindow.end / 60), activeWindow.end % 60)}`
-        : `Passable until ${clockLabel(Math.floor(activeWindow.end / 60), activeWindow.end % 60)}`;
+        : `Open until ${clockLabel(Math.floor(activeWindow.end / 60), activeWindow.end % 60)}`;
     } else {
       accessStatus.classList.add('status-closed');
       accessStatus.textContent = language === 'fr' ? 'FERMÉ' : 'CLOSED';
