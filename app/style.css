@@ -49,7 +49,7 @@ figcaption { margin-top: .4rem; font-size: .9rem; color: var(--muted); }
 .hero .stores a { color: var(--foam); font: 800 1.2rem var(--head); text-decoration: underline; text-decoration-color: var(--amber); text-decoration-thickness: 3px; text-underline-offset: .3em; padding-block: .55rem; }
 .hero .stores a:hover { color: #fff; }
 .hero-text .trial { font-size: .9rem; color: var(--foam); margin: 0; }
-.widgets { grid-column: 1 / -1; grid-row: 2; display: grid; grid-template-columns: minmax(0, 2.1fr) minmax(0, 1fr) minmax(0, 1fr); gap: 1rem; max-width: 60rem; margin: clamp(1.5rem, 4vw, 2.5rem) 0 0; padding: 0; list-style: none; }
+.widgets { grid-column: 1 / -1; grid-row: 2; display: grid; grid-template-columns: minmax(0, 2.1fr) minmax(0, 1fr) minmax(0, 1fr); gap: 1rem; margin: clamp(1.5rem, 4vw, 2.5rem) 0 0; padding: 0; list-style: none; }
 .widget { position: relative; display: flex; flex-direction: column; gap: .3rem; min-height: 10.5rem; padding: 1.1rem 1.2rem; border-radius: 1.4rem; background: var(--foam); color: var(--marine); }
 .w-medium { flex-direction: row; gap: 1.1rem; }
 .w-col { position: relative; flex: 1; display: flex; flex-direction: column; gap: .3rem; min-width: 0; }
