@@ -232,6 +232,5 @@
     note.hidden = !expanded;
   });
 
-  // An automatically advancing story runs while it is visible.
   setLanguage(language);
 })();
