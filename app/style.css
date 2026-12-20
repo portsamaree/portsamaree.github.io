@@ -101,6 +101,15 @@ figure { margin: 0; }
 .download .button { min-height: 3.25rem; padding: 0 1.75rem; font-size: 1.05rem; margin: 0; }
 .download .stores span { font-weight: 600; }
 .download p { color: var(--marine); }
+.counts { --bg: var(--marine); color: var(--sand); padding-block: clamp(1rem, 3vw, 2rem) clamp(2.5rem, 7vw, 5rem) !important; }
+.counts h2 { margin: 0; color: var(--amber); font-size: clamp(2.2rem, 6vw, 4.4rem); line-height: .95; text-transform: uppercase; }
+.counts-lead { max-width: 44rem; margin: 1rem 0 0; font-size: clamp(1.05rem, 1.6vw, 1.25rem); color: var(--foam); }
+.counts-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.5rem; margin: clamp(1.8rem, 4vw, 3rem) 0 0; }
+.counts-grid div { display: flex; flex-direction: column-reverse; justify-content: flex-end; border-top: 2px solid rgba(168, 218, 220, .3); padding-top: .8rem; }
+.counts-grid dd { margin: 0; font-family: var(--head); font-weight: 800; font-size: clamp(2.6rem, 6vw, 4.6rem); line-height: 1; letter-spacing: -.03em; color: var(--sand); font-variant-numeric: tabular-nums; }
+.counts-grid dt { margin-top: .35rem; color: var(--foam); font-weight: 600; }
+.counts-grid .counts-tide { border-top-color: var(--eau); }
+.counts-grid .counts-tide dd { color: var(--foam); }
 @media (max-width: 860px) {
   .hero { grid-template-columns: 1fr; }
   .hero-text, .hero-photo { grid-column: 1; }
@@ -112,6 +121,8 @@ figure { margin: 0; }
   .widget strong { font-size: 1.12rem; }
 }
 @media (max-width: 760px) {
+  .counts-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .counts-grid .counts-tide { grid-column: 1 / -1; }
   .feature, .wearable, .principle-list { grid-template-columns: 1fr; gap: 1.5rem; }
   .feature-copy { position: static; }
   .topnav { order: 3; width: 100%; margin-left: 0; justify-content: space-between; gap: .5rem; }
