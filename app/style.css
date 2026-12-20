@@ -337,5 +337,5 @@ figcaption { margin-top: .4rem; font-size: .9rem; color: var(--muted); }
 .try-it .try-heading > p:last-child { margin: 0; max-width: 62ch; font-size: 1.0625rem; color: var(--muted); }
 .try-it { padding-bottom: clamp(3.5rem, 8vw, 6.5rem); }
 
-.footer .credit { opacity: .75; }
+.footer .credit { display: block; opacity: .75; }
 .footer .credit a { color: inherit; text-decoration: underline; text-underline-offset: .15em; }
