@@ -44,7 +44,7 @@ figcaption { margin-top: .4rem; font-size: .9rem; color: var(--muted); }
 .hero-text p { color: #d4e0e9; font-size: clamp(1.05rem, 1.5vw, 1.25rem); line-height: 1.45; margin: 0 0 1.1rem; }
 .hero-text p strong { color: var(--foam); }
 .hero-photo { grid-column: 2; grid-row: 1; align-self: stretch; min-height: 20rem; }
-.hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 44% 50%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 28%); mask-image: linear-gradient(90deg, transparent, #000 28%); }
+.hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 42% 50%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 28%); mask-image: linear-gradient(90deg, transparent, #000 28%); }
 .hero .stores { display: flex; flex-wrap: wrap; gap: .5rem 2rem; margin: 1.75rem 0 .5rem !important; }
 .hero .stores a { color: var(--foam); font: 800 1.2rem var(--head); text-decoration: underline; text-decoration-color: var(--amber); text-decoration-thickness: 3px; text-underline-offset: .3em; padding-block: .55rem; }
 .hero .stores a:hover { color: #fff; }
@@ -336,3 +336,6 @@ figcaption { margin-top: .4rem; font-size: .9rem; color: var(--muted); }
 .try-it .try-heading h2 { font-size: clamp(2rem, 4.6vw, 3.5rem); line-height: 1.05; letter-spacing: -.03em; margin: 0 0 .75rem; }
 .try-it .try-heading > p:last-child { margin: 0; max-width: 62ch; font-size: 1.0625rem; color: var(--muted); }
 .try-it { padding-bottom: clamp(3.5rem, 8vw, 6.5rem); }
+
+.footer .credit { opacity: .75; }
+.footer .credit a { color: inherit; text-decoration: underline; text-underline-offset: .15em; }
