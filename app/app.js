@@ -18,19 +18,11 @@
       image.src = image.dataset[`${language}Src`];
       image.alt = image.dataset[`${language}Alt`] || image.alt;
     });
+    document.querySelectorAll('img[data-fr-alt][data-en-alt]').forEach((image) => {
+      image.alt = image.dataset[`${language}Alt`];
+    });
     document.querySelectorAll('[data-fr-label][data-en-label]').forEach((element) => {
       element.setAttribute('aria-label', element.dataset[`${language}Label`]);
-    });
-    document.querySelectorAll('[data-time]').forEach((element) => {
-      const [hours, minutes] = element.dataset.time.split(':');
-      element.textContent = language === 'fr' ? `${hours} h ${minutes}` : `${hours}:${minutes}`;
-    });
-    document.querySelectorAll('[data-hour][data-kind]').forEach((element) => {
-      const hour = element.dataset.hour;
-      const kind = language === 'fr'
-        ? (element.dataset.kind === 'low' ? 'BM' : 'PM')
-        : (element.dataset.kind === 'low' ? 'LW' : 'HW');
-      element.textContent = language === 'fr' ? `${hour} h 00 · ${kind}` : `${hour}:00 · ${kind}`;
     });
     document.querySelector('#heure-acces').setAttribute('aria-label', language === 'fr'
       ? 'Faire défiler l’heure de minuit à 23 h 55'
@@ -241,62 +233,5 @@
   });
 
   // An automatically advancing story runs while it is visible.
-  const storyPlayer = document.querySelector('[data-story-player]');
-  const storyFrames = [...document.querySelectorAll('[data-story-frame]')];
-  const storyDurations = [3200, 3000, 2300, 2700, 3300];
-  let storyStep = 0;
-  let storyTimer = null;
-  let storyVisible = false;
-  const reducedStoryMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  function showStoryStep(step) {
-    storyStep = step;
-    storyFrames.forEach((frame, index) => frame.classList.toggle('is-active', index === step));
-  }
-
-  function stopStory() {
-    window.clearTimeout(storyTimer);
-    storyTimer = null;
-  }
-
-  function advanceStory() {
-    stopStory();
-    if (reducedStoryMotion || !storyVisible || document.hidden) return;
-    storyTimer = window.setTimeout(() => {
-      showStoryStep((storyStep + 1) % storyFrames.length);
-      advanceStory();
-    }, storyDurations[storyStep]);
-  }
-
-  if (!reducedStoryMotion && 'IntersectionObserver' in window) {
-    const storyObserver = new IntersectionObserver(([entry]) => {
-      storyVisible = entry.isIntersecting;
-      if (storyVisible) advanceStory();
-      else stopStory();
-    }, { threshold: 0.2 });
-    storyObserver.observe(storyPlayer);
-    document.addEventListener('visibilitychange', advanceStory);
-  } else if (!reducedStoryMotion) {
-    storyVisible = true;
-    advanceStory();
-  }
-  showStoryStep(0);
-  updateAccess();
-  updateKeel();
-
-  // Reveal on scroll, with no motion at all when the visitor requests reduced motion.
-  if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    document.body.classList.add('js-ready');
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12 });
-    document.querySelectorAll('.reveal').forEach((element) => observer.observe(element));
-  }
-
   setLanguage(language);
 })();
