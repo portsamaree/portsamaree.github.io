@@ -34,7 +34,6 @@ main > section.wrap { padding-block: clamp(3.5rem, 8vw, 6.5rem); margin-block: 0
 .topnav a:hover { color: #fff; text-decoration: underline; text-decoration-color: var(--amber); text-decoration-thickness: 2px; }
 #langue { min-width: 2.75rem; min-height: 2.75rem; background: none; border: 0; border-radius: 4px; color: var(--foam); font-weight: 700; cursor: pointer; }
 figure { margin: 0; }
-figcaption { margin-top: .4rem; font-size: .9rem; color: var(--muted); }
 .photo img, .photo video { width: 100%; height: auto; }
 /* Haut de page */
 .hero { --bg: var(--marine); color: var(--sand); display: grid; grid-template-columns: minmax(0, 1fr) minmax(15rem, 27%); gap: 1rem 3rem; align-items: start; padding-top: clamp(1.5rem, 4vw, 3rem) !important; }
@@ -93,11 +92,9 @@ figcaption { margin-top: .4rem; font-size: .9rem; color: var(--muted); }
 .feature-copy { position: sticky; top: 2rem; }
 .feature-media { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1.25rem; align-items: start; }
 .shot-card img { width: auto; max-height: 34rem; margin-inline: auto; border-radius: 1.2rem; }
-.shot-card figcaption { text-align: center; }
 .feature-media img, .feature-media video { border-radius: 1rem; }
 .wearable { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: center; margin-block: 3rem; }
 .wearable-visual img { -webkit-mask-image: radial-gradient(ellipse 72% 70% at 50% 50%, #000 62%, transparent 100%); mask-image: radial-gradient(ellipse 72% 70% at 50% 50%, #000 62%, transparent 100%); }
-.wearable-visual figcaption { text-align: center; color: var(--foam); }
 .principle-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem; padding-top: 2.5rem; }
 .safety-note { font-size: .9rem; color: var(--muted); }
 .download .stores { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem; margin: 1.5rem 0 1rem; }
