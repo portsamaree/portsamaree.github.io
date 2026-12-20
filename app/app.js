@@ -232,5 +232,11 @@
     note.hidden = !expanded;
   });
 
+  const backdrop = document.querySelector('.counts-bg');
+  if (backdrop && matchMedia('(min-width: 861px) and (prefers-reduced-motion: no-preference)').matches) {
+    backdrop.src = backdrop.dataset.src;
+    backdrop.play().catch(() => {});
+  }
+
   setLanguage(language);
 })();
