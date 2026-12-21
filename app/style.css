@@ -351,3 +351,7 @@ figure { margin: 0; }
 .punch { font-style: italic; color: var(--mer); max-width: 38rem; margin-top: .6rem; }
 .counts .punch { color: var(--amber); }
 .hero .punch { color: var(--foam); }
+.topbar { position: sticky; top: 0; z-index: 30; }
+@media (max-width: 620px) { .topbar { padding-block: .7rem; } }
+html { scroll-padding-top: 5.5rem; }
+@media (max-width: 620px) { html { scroll-padding-top: 6.5rem; } }
