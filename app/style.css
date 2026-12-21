@@ -347,3 +347,7 @@ figure { margin: 0; }
 
 .footer .credit { display: block; opacity: .75; }
 .footer .credit a { color: inherit; text-decoration: underline; text-underline-offset: .15em; }
+
+.punch { font-style: italic; color: var(--mer); max-width: 38rem; margin-top: .6rem; }
+.counts .punch { color: var(--amber); }
+.hero .punch { color: var(--foam); }
