@@ -21,3 +21,6 @@
 .port-index li { padding-block: .15rem; }
 .port-page .footer p a { color: inherit; }
 @media (max-width: 620px) { .port-facts { grid-template-columns: 1fr; gap: .2rem; } .port-facts dd { margin-bottom: .6rem; } }
+.qa { max-width: 46rem; }
+.qa h2 { font-size: 1.25rem; margin: 2.2rem 0 .5rem; }
+.qa p { margin: 0; }

@@ -1,0 +1,20 @@
+# Ports à marée
+
+> Application iPhone et Android (avec Apple Watch et Wear OS) qui donne les heures d'accès des ports à écluse, à porte, à seuil et d'échouage de la Manche et de l'Atlantique, de Dunkerque au Pays basque, avec les îles Anglo-Normandes, la Belgique et les Pays-Bas. Elle calcule aussi l'heure d'échouage et de flottaison d'un bateau à partir de la sonde, du tirant d'eau et de la marée. En français et en anglais (English name: Tidal Harbours).
+
+- 77 ports à écluse, porte ou seuil ; 110 ports d'échouage ; marées de 186 points de référence.
+- Horaires repris des calendriers et des règles publiés par chaque port, croisés avec la marée.
+- Marées calculées dans le téléphone, sans réseau, pour les vingt prochaines années ; comparées port par port aux prédictions du Shom.
+- Trois mois d'essai gratuit, puis abonnement annuel. Pas de compte à créer.
+- Une aide à la préparation : vérifier auprès du port et sur les cartes nautiques.
+
+## Pages
+
+- [Présentation de l'app](https://portsamaree.github.io/app/): ce que fait l'app, en français et en anglais
+- [Liste des ports](https://portsamaree.github.io/app/ports/): les 200 ports couverts, par zone, avec une page par port (type d'accès, règle publiée, cotes, téléphone)
+- [Questions et réponses](https://portsamaree.github.io/app/questions/): horaires, échouage, fiabilité des marées, montre, prix
+
+## Téléchargement
+
+- [App Store](https://apps.apple.com/app/id6799664370)
+- [Google Play](https://play.google.com/store/apps/details?id=fr.portsamaree)
