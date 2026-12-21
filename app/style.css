@@ -103,6 +103,8 @@ figure { margin: 0; }
 .download p { color: var(--marine); }
 .counts { --bg: var(--marine); color: var(--sand); position: relative; isolation: isolate; padding-block: clamp(2.5rem, 7vw, 5rem) !important; }
 .counts-bg { max-width: none; position: absolute; z-index: -1; top: 0; left: 50%; width: 100vw; height: 100%; transform: translateX(-50%); object-fit: cover; opacity: .3; pointer-events: none; -webkit-mask-image: linear-gradient(transparent, #000 22%, #000 78%, transparent); mask-image: linear-gradient(transparent, #000 22%, #000 78%, transparent); }
+.counts-more { margin: 2rem 0 0; }
+.counts-more a { color: var(--sand); font-weight: 700; text-decoration-color: var(--amber); text-underline-offset: .2em; }
 .counts h2 { margin: 0; color: var(--amber); font-size: clamp(2.2rem, 6vw, 4.4rem); line-height: .95; text-transform: uppercase; }
 .counts-lead { max-width: 44rem; margin: 1rem 0 0; font-size: clamp(1.05rem, 1.6vw, 1.25rem); color: var(--foam); }
 .counts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 52rem; gap: 1.5rem; margin: clamp(1.8rem, 4vw, 3rem) 0 0; }
