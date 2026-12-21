@@ -10,7 +10,8 @@
 
 ## Pages
 
-- [Présentation de l'app](https://portsamaree.github.io/app/): ce que fait l'app, en français et en anglais
+- [Présentation de l'app](https://portsamaree.github.io/app/): ce que fait l'app, en français
+- [About the app, in English](https://portsamaree.github.io/app/en/): the same page in English, with English harbour pages at /app/en/ports/
 - [Liste des ports](https://portsamaree.github.io/app/ports/): les 200 ports couverts, par zone, avec une page par port (type d'accès, règle publiée, cotes, téléphone)
 - [Questions et réponses](https://portsamaree.github.io/app/questions/): horaires, échouage, fiabilité des marées, montre, prix
 

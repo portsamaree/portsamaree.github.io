@@ -5,7 +5,7 @@
     try { return localStorage.getItem('portsamaree-language'); }
     catch { return null; }
   })();
-  let language = savedLanguage || (navigator.language?.toLowerCase().startsWith('en') ? 'en' : 'fr');
+  let language = root.dataset.pageLang || savedLanguage || (navigator.language?.toLowerCase().startsWith('en') ? 'en' : 'fr');
 
   function setLanguage(next) {
     language = next;
@@ -35,23 +35,21 @@
       : 'Adjust the sounding from 0.60 to 2.40 metres');
     languageButton.textContent = language === 'fr' ? 'EN' : 'FR';
     languageButton.setAttribute('aria-label', language === 'fr' ? 'Switch to English' : 'Passer en français');
-    document.title = language === 'fr'
-      ? 'Ports à marée : les heures d’accès aux ports'
-      : 'Tidal Harbours: harbour access times';
-    document.querySelector('meta[name="description"]').content = language === 'fr'
-      ? 'Ports à marée réunit les horaires d’accès et les marées des ports situés en France, en Belgique, aux Pays-Bas et dans les îles Anglo-Normandes.'
-      : 'Tidal Harbours brings port access times and local tides together for France, Belgium, the Netherlands and the Channel Islands.';
-    document.querySelector('meta[property="og:title"]').content = document.title;
-    document.querySelector('meta[property="og:description"]').content = language === 'fr'
-      ? 'Horaires d’accès et marées des ports en France, en Belgique, aux Pays-Bas et dans les îles Anglo-Normandes.'
-      : 'Port access times and local tides for France, Belgium, the Netherlands and the Channel Islands.';
     try { localStorage.setItem('portsamaree-language', language); }
     catch { /* Language selection remains available for this page view. */ }
     updateAccess();
     updateKeel();
   }
 
-  languageButton.addEventListener('click', () => setLanguage(language === 'fr' ? 'en' : 'fr'));
+  languageButton.addEventListener('click', () => {
+    const next = language === 'fr' ? 'en' : 'fr';
+    if (root.dataset.altHref) {
+      try { localStorage.setItem('portsamaree-language', next); } catch { /* sans stockage, le lien suffit */ }
+      location.href = root.dataset.altHref;
+    } else {
+      setLanguage(next);
+    }
+  });
   document.querySelector('#annee').textContent = new Date().getFullYear();
 
   // The time wheel follows the app's 24-hour time selector. These two access windows
