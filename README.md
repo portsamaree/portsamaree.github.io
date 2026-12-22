@@ -5,7 +5,7 @@ Ce dépôt héberge les pages publiques de Ports à marée. Il ne contient pas l
 | adresse | ce que c'est |
 |---|---|
 | `/` | politique de confidentialité, français et anglais |
-| `/app/` | page de présentation de l'application, français et anglais |
+| `/app/` | renvois vers https://portsamaree.fr/, où est maintenant le site |
 | `/maj/v1/` | canal signé de mise à jour des horaires |
 
 ## ⚠️ La page de confidentialité ne s'édite pas ici
@@ -21,7 +21,7 @@ chercher les horaires d'écluses.
 Pour la mettre à jour : corriger le texte dans l'app, relancer le script,
 recopier le résultat ici.
 
-La vitrine `/app/` est une page distincte. La racine reste l'adresse de confidentialité déclarée
+La vitrine est sur https://portsamaree.fr/ (dépôt `portsamaree.fr`) ; `/app/` n'a plus que des renvois. La racine reste l'adresse de confidentialité déclarée
 dans les boutiques : ne pas remplacer `index.html` par la vitrine sans modifier au préalable les
 fiches des deux boutiques et l'application.
 
